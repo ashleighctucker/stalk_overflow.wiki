@@ -57,9 +57,11 @@
 * I am also allowed to delete my answer, `/question/:id/:id`. 
 
 **************
-
-# 
-
+ 
+#  Upvote/Downvote  
+* As a logged-in user, I am able to locate two buttons, like and dislike, and vote on an answer.   
+* (Bonus): As a logged-in user, I am able to locate two buttons, like and dislike, and vote on a comment.
+* (Bonus): As a logged-in user, I am able to locate two buttons, like and dislike, and vote on a question.
 
 
 
