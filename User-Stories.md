@@ -44,25 +44,37 @@
 **************
 
 # Ask Questions 
-* As a logged-in user, I am able to locate a `/askAQuestion` button and ask any questions I want. 
-* Once I submitted my question `/question/:id`, I am able to edit and rephrase my own question. 
-* I am also allowed to delete my question, `/question/:id`. 
+* As a logged-in user, I am able to locate a `/questions` link and ask any questions I want. 
+* Once I submitted my question `/questions/:questionId`, I am able to edit and rephrase my own question. 
+* I am also allowed to delete my question, `/questions/:questionId`. 
 
 
 **************
 
 # Answer Questions 
-* As a logged-in user, I am able to locate a question `/question/:id` and answer the question. 
-* Once I submitted my answer `/question/:id/:id`, I am able to edit and rephrase my own answer. 
-* I am also allowed to delete my answer, `/question/:id/:id`. 
+* As a logged-in user, I am able to locate a question `/questions/:questionId` and answer the question. 
+* Once I submitted my answer `/questions/:questionId/answers/:answerId`, I am able to edit and rephrase my own answer. 
+* I am also allowed to delete my answer, `/questions/:questionId/answers/:answerId`. 
+
+**************
+
+# Search Questions 
+* As a user (logged in or not), I am able to search for questions from the navbar. 
+* (Bonus): As a user (logged in or not), I am able to search for questions by category in the navbar. 
 
 **************
  
 #  Upvote/Downvote  
-* As a logged-in user, I am able to locate two buttons, like and dislike, and vote on an answer.   
-* (Bonus): As a logged-in user, I am able to locate two buttons, like and dislike, and vote on a comment.
-* (Bonus): As a logged-in user, I am able to locate two buttons, like and dislike, and vote on a question.
+* As a logged-in user, I am able to locate two buttons, upvote and downvote, and vote on an answer at `/questions/:questionId/answers/:answerId`.   
+* (Bonus): As a logged-in user, I am able to locate two buttons, upvote and downvote, and vote on a comment at `/questions/:questionId`.
+* (Bonus): As a logged-in user, I am able to locate two buttons, upvote and downvote, and vote on a question at `/questions/:questionId`.
 
+**************
+
+# Add Comments 
+* (Bonus): As a logged-in user, I am able to locate a question `/questions/:questionId` and comment on the question or answers. 
+* (Bonus): Once I submitted my comment `/comments/:commentId`, I am able to edit and rephrase my own commment. 
+* I am also allowed to delete my comment, `/comments/:commentId`. 
 
 
 
