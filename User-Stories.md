@@ -44,8 +44,16 @@
 **************
 
 # Ask Questions 
-* As a logged-in user, I am able to locate a `/questions` link and ask any questions I want. 
-* Once I submitted my question `/questions/:questionId`, I am able to edit and rephrase my own question. 
+* As logged in user, I want to be able to ask a new question via a button on the navigation bar.
+     * While on `/questions/ask` page:
+          * I can submit a new question 
+               * So that I can get help with my plants.
+* As a logged in user, I want to be able to edit my previously asked questions.
+     * While on `/questions/:questionId` page:
+          * I can edit my question
+               * So that I can fix any mistakes in or rephrase my previously asked question
+
+
 * I am also allowed to delete my question, `/questions/:questionId`. 
 
 
