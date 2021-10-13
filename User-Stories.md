@@ -51,38 +51,68 @@
 * As a logged in user, I want to be able to edit my previously asked questions.
      * While on `/questions/:questionId` page:
           * I can edit my question
-               * So that I can fix any mistakes in or rephrase my previously asked question
-
-
-* I am also allowed to delete my question, `/questions/:questionId`. 
-
+               *  So that I can fix any mistakes or rephrase my question
+* As a logged in user, I want to be able to delete my previously asked questions.
+     * While on the `/questions/:questionId` page: 
+          * I can delete my question
+               * So that there is no history of this previously asked question
 
 **************
 
 # Answer Questions 
-* As a logged-in user, I am able to locate a question `/questions/:questionId` and answer the question. 
-* Once I submitted my answer `/questions/:questionId/answers/:answerId`, I am able to edit and rephrase my own answer. 
-* I am also allowed to delete my answer, `/questions/:questionId/answers/:answerId`. 
+* As a logged in user, I want to be able to answer questions.
+     * While on the `/questions/:questionId` page:
+          * I can answer that specific question
+               * So that I can help other users with their plants. 
+* As a logged in user, I want to be able to edit my previous answers. 
+     * While on the `/questions/:questionId/answers/:answerId` page: 
+          * I can edit my previous answer 
+               * So that I can fix any mistakes or rephrase my answer
+* As a logged in user, I want to be able to delete my previous answers.
+     * While on the `/questions/:questionId/answers/:answerId` page: 
+          * I can delete my previous answer
+               * So that there is no history of that answer 
 
 **************
 
 # Search Questions 
-* As a user (logged in or not), I am able to search for questions from the navbar. 
-* (Bonus): As a user (logged in or not), I am able to search for questions by category in the navbar. 
+* As a user, logged in or not, I want to be able to search for questions from the navigation bar.
+     * While on any page of the site:
+          * I can search for questions 
+               * So that I can find questions similar to mine or questions I'd like to help answer
+* (Bonus) As a user, logged in or not, I want to be able to search for questions by category.
+     * While on the `/results` page:
+          * I can filter search results by categories
+               * So that my search results are more specific 
 
 **************
  
 #  Upvote/Downvote  
-* As a logged-in user, I am able to locate two buttons, upvote and downvote, and vote on an answer at `/questions/:questionId/answers/:answerId`.   
-* (Bonus): As a logged-in user, I am able to locate two buttons, upvote and downvote, and vote on a comment at `/questions/:questionId`.
-* (Bonus): As a logged-in user, I am able to locate two buttons, upvote and downvote, and vote on a question at `/questions/:questionId`.
+* As a logged in user, I want to be able to upvote and downvote answers.
+      * While on `/questions/:questionId/` page:
+           * I am able to locate two buttons, upvote and downvote, on the answer, and vote on the answer
+               * So that I can indicate if I think the it was a good answer to the question
+* (Bonus): As a logged in user, I want to be able to upvote and downvote questions.
+      * While on `/questions/:questionId/` page:
+           * I am able to locate two buttons, upvote and downvote, on the question, and vote on the question
+               * So that I can indicate if I think the it was a good question
 
 **************
 
 # Add Comments 
-* (Bonus): As a logged-in user, I am able to locate a question `/questions/:questionId` and comment on the question or answers. 
-* (Bonus): Once I submitted my comment `/comments/:commentId`, I am able to edit and rephrase my own commment. 
-* I am also allowed to delete my comment, `/comments/:commentId`. 
+* (Bonus): As a logged in user, I want to be able to comment on questions and answers.
+     * While on `/questions/:questionId` page: 
+          * I am able to leave comments on any existing/listed answers and the question itself
+               * So that I can comment on the question or the answer with my own input 
+* (Bonus): As a logged in user, I want to be able to edit my previous comments.
+     * While on `/questions/:questionId` page: 
+          * I am able to edit any comments I have left
+               * So that I can fix any mistakes or rephrase my comment
+* (Bonus): As a logged in user, I want to be able to delete my previous comments.
+     * While on `/questions/:questionId` page: 
+          * I am able to delete a comment I previously made
+               * So that there is no history of that comment 
+
 
 
 
