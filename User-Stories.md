@@ -89,12 +89,12 @@
  
 #  Upvote/Downvote  
 * As a logged in user, I want to be able to upvote and downvote answers.
-      * While on `/questions/:questionId/` page:
-           * I am able to locate two buttons, upvote and downvote, on the answer, and vote on the answer
+     * While on `/questions/:questionId/` page:
+          * I am able to locate two buttons, upvote and downvote, on the answer, and vote on the answer
                * So that I can indicate if I think the it was a good answer to the question
 * (Bonus): As a logged in user, I want to be able to upvote and downvote questions.
-      * While on `/questions/:questionId/` page:
-           * I am able to locate two buttons, upvote and downvote, on the question, and vote on the question
+     * While on `/questions/:questionId/` page:
+          * I am able to locate two buttons, upvote and downvote, on the question, and vote on the question
                * So that I can indicate if I think the it was a good question
 
 **************
