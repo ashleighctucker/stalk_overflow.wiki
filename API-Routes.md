@@ -21,3 +21,24 @@
      * DELETE `/questions/:questionId/answers/:answerId`
 
 **********
+
+# Search Questions
+* As a user, can search for questions
+     * GET `/questions`
+
+**********
+
+# Upvotes & Downvotes
+* As a logged in user, can vote on a answer
+     * POST `/answers/:answerId/votes`
+* As a logged in user, can change vote on an answer
+     * PUT `/answers/:answerId/votes/:voteId` (do we need the id?)
+* As a logged in user, can delete a vote on an answer
+     * DELETE `/answers/:answerId/votes/:voteId` (do we need the id?)
+***
+* (Bonus): As a logged in user, can vote on a question
+     * POST `/questions/:questionId/votes`
+* (Bonus): As a logged in user, can change vote on an question
+     * PUT `/questions/:questionId/votes/:voteId` (do we need the id?)
+* (Bonus): As a logged in user, can delete a vote on an question
+     * DELETE `/questions/:questionId/votes/:voteId` (do we need the id?)
