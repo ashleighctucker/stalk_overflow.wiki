@@ -16,9 +16,9 @@
 * As a logged in user, I can answer a question
      * POST `/questions/:questionId/answers`
 * As a logged in user, I can edit my answer
-     * PUT `/questions/:questionId/answers/:answerId`
+     * PUT `/answers/:answerId`
 * As a logged in user, I can delete my answer
-     * DELETE `/questions/:questionId/answers/:answerId`
+     * DELETE `/answers/:answerId`
 
 **********
 
