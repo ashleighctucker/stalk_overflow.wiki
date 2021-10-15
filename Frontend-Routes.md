@@ -20,8 +20,7 @@
 # Ask Question
 * GET `/questions/ask`
 * POST `/questions/ask`
-* PUT `question/:questionId`
-* DELETE `question/:questionId`
+
 
 ******
 
@@ -33,8 +32,7 @@
 # Answer Question
 * GET `questions/:questionId/answers`
 * POST `questions/:questionId/answers`
-* PUT `answers/:answerId`
-* DELETE `answers/:answerId`
+
 
 ******
 
