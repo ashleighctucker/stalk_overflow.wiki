@@ -6,7 +6,7 @@
 * As a logged in user, can ask a question
      * POST `/questions`
 * As a logged in user, can edit a question
-     * PUT `/questions/:questionId`
+     * POST `/questions/edit/:questionId`
 * As a logged in user, can delete a question
      * DELETE `/questions/:questionId`
 
