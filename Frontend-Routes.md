@@ -2,7 +2,6 @@
 
 # Sign-Up
 * GET `/sign-up`
-* POST `/sign-up`
 
 ******
 
