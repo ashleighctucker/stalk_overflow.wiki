@@ -8,7 +8,7 @@
 * As a logged in user, can edit a question
      * POST `/questions/edit/:questionId`
 * As a logged in user, can delete a question
-     * DELETE `/questions/:questionId`
+     * POST `/questions/delete/:questionId`
 
 **********
 
