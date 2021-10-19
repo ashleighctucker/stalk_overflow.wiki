@@ -7,7 +7,6 @@
 
 # Log In
 * GET `/login`
-* POST `/login`
 
 ******
 
