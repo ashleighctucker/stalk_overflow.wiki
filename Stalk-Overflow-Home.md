@@ -23,6 +23,22 @@ Stalk overflow requires Postgres.
 8. You can start the server by running `npm start` in your console, nodemon is installed as a dev dependency so that you can make live changes without restarting the server. Happy coding!
 
 
+***
+
+Tech-Stack:
+* Javascript
+* node.js
+* Sequelize
+* Pug.js
+* Faker API
+* Express.js
 
 
+***
+
+Future Features for Stalk Overflow:
+* A users page that shows current users, sorting by activity
+* Comments on answers and questions(full crud)
+* Adding question categories
+* Searching by category/user
 
