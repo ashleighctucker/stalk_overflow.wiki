@@ -22,12 +22,6 @@
 
 **********
 
-# Search Questions
-* As a user, can search for questions
-     * All `/search/:searchTerm`
-
-**********
-
 # Upvotes & Downvotes
 * As a logged in user, can vote on a answer
      * POST `/answers/:answerId/votes`
