@@ -22,7 +22,7 @@
 ******
 
 # Search For Question
-* GET `/questions/search`
+* ALL `/search/:searchTerm`
 
 ******
 
