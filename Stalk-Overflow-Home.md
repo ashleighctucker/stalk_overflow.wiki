@@ -9,6 +9,17 @@ Stalk Overflow is a clone of stack overflow with CRUD operations for questions a
 
 ***
 
+Tech-Stack:
+* Javascript
+* node.js
+* Sequelize
+* Pug.js
+* Faker API
+* Express.js
+
+
+***
+
 
 Want to contribute to stalk overflow or try it out locally? 
 Stalk overflow requires Postgres. 
@@ -21,17 +32,6 @@ Stalk overflow requires Postgres.
 7. Seed the database by running the command: `npx dotenv sequelize db:seed:all` 
     (note, this will sometimes fail on adding Answers, if it fails run `npx dotenv sequelize db:seed:undo:all` and try the seed command again, repeat if necessary)
 8. You can start the server by running `npm start` in your console, nodemon is installed as a dev dependency so that you can make live changes without restarting the server. Happy coding!
-
-
-***
-
-Tech-Stack:
-* Javascript
-* node.js
-* Sequelize
-* Pug.js
-* Faker API
-* Express.js
 
 
 ***
