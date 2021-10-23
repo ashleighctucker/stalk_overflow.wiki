@@ -8,6 +8,8 @@ Stalk Overflow is a clone of stack overflow with CRUD operations for questions a
 
 Want to contribute to stalk overflow or try it out locally? 
 Stalk overflow requires Postgres. 
+***
+
 (1) Clone our repo with the command:
    `gh repo clone ashleighctucker/stalk_overflow`
 (2) CD into the project directory and install dependencies with the command:
