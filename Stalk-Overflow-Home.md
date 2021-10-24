@@ -41,3 +41,6 @@ Future Features for Stalk Overflow:
 * Adding question categories
 * Searching by category/user
 
+***
+
+![Database Schema](https://github.com/ashleighctucker/stalk_overflow/blob/main/images/DBschema.png)
